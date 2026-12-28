@@ -1,0 +1,24 @@
+# RECONSTRUCTED configuration: original config.py was unavailable.
+APP_NAME="FusionPal"
+MIN_ANSWER_WORDS=5
+ALLOWED_CATEGORIES={"p2p","o2c","h2r"}
+VAL_RATIO=0.2
+SEED=42
+SYSTEM_PROMPT="You are FusionPal. Answer only Oracle Fusion P2P, O2C and H2R business-process questions using company-approved information."
+PROMPT_TEMPLATE="{system_prompt}\n\n### Question:\n{question}\n\n### Response:"
+IGNORE_INDEX=-100
+MODEL_ID="HuggingFaceTB/SmolLM2-135M-Instruct"
+LORA_R=8
+LORA_ALPHA=16
+LORA_DROPOUT=0.05
+LORA_TARGET_MODULES=["q_proj","k_proj","v_proj","o_proj"]
+EPOCHS=6
+BATCH_SIZE=2
+LEARNING_RATE=0.002
+MAX_LENGTH=256
+GRAD_CLIP_NORM=1.0
+DOMAIN_KEYWORDS={"p2p","o2c","h2r","supplier","invoice","purchase","order","po","payroll","payslip","leave","employee","dunning","credit","customer","sales","receipt"}
+RESPONSE_MARKER="### Response:"
+REFUSAL_MESSAGE="I can only help with Oracle Fusion business processes such as Procure-to-Pay, Order-to-Cash and Hire-to-Retire."
+FALLBACK_MESSAGE="I don't have enough information to answer that question."
+MAX_NEW_TOKENS=100
